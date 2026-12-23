@@ -1,0 +1,25 @@
+# A tour of the player. Every "show" is a golden frame.
+show start
+keys <Enter>
+wait 3000
+keys aaa
+keys <Down><Down>n
+show playing and queued
+keys 2<Enter><Down><Enter><Down><Down>
+show browse tree
+keys 1/heavy glac<Enter>
+show search
+keys <Esc>/2:30-3:00<Enter>
+show duration range
+keys <Esc>ob
+wait 20000
+show bad network
+keys <Esc>5
+show x-ray
+keys 1<Esc>fgz
+keys <Tab>
+show favourite, journey, queue focus
+keys q
+show quit confirmation
+keys n
+show stayed

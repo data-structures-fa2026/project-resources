@@ -1,0 +1,350 @@
+### start
+ ♪ NAVA     1 Library   2 Browse   3 Playlist   4 Top 25   5 X-ray                                  speed x1
+╭─ Library - 2000 tracks ─────────────────────────────────────╮╭─ Now playing ───────────────────────────────╮
+│   Title                    Artist^               Time  Plays││ Nothing playing                             │
+│   No Thunder               Anya Petrov           2:46      3┃│ Press Enter on a track, or a to queue it    │
+│   Anchor & Harvest         Anya Petrov           4:31      4││                                             │
+│   Meadow of Lantern        Anya Petrov           3:18     78││                                             │
+│   No Pattern               Anya Petrov           4:58      5││ buffer ░░░░░░░░░░░░░░░░░░░░░ 0/64           │
+│   Rhythm of Horizon        Anya Petrov           3:33      0││ ring: head 0 tail 0  underruns 0            │
+│   Rhythm of Forest         Anya Petrov           3:48     18││ ● stopped   speed x1                        │
+│   Satellite & Horizon      Anya Petrov           3:37      4│╰─────────────────────────────────────────────╯
+│   Northern River           Anya Petrov           3:59      0│╭─ Up next - deque, 0 tracks, 0:00:00 ────────╮
+│   Window of Horizon        Anya Petrov           2:45      0││ Empty - a add, n next, r radio              │
+│   Meadow of Ink            Anya Petrov           2:00      1││                                             │
+│   Upper Compass            Anya Petrov           3:50    572││                                             │
+│   Shadow of Ocean          Anya Petrov           4:47      0││                                             │
+│   Number of Quarry         Anya Petrov           3:26    514││                                             │
+│   The Cathedral            Anya Petrov           3:10     37││                                             │
+│   The Thunder              Anya Petrov           2:36    200││                                             │
+│   Lost Bridge              Anya Petrov           2:19     47││                                             │
+│   The Harbor               Anya Petrov           2:29    116││                                             │
+│   Lazy Rhythm              Anya Petrov           3:31     26││                                             │
+│   No Meadow                Anya Petrov           4:17     84││                                             │
+│   Mirror of Engine         Anya Petrov           3:21    170││                                             │
+│   Kingdom & Harbor         Anya Petrov           4:46     23││                                             │
+│   Gilded Glacier           Anya Petrov           4:32      1││                                             │
+│   No Journey               Anya Petrov           3:55     12│╰─────────────────────────────────────────────╯
+│   No Harbor                Anya Petrov           3:01      5│╭─ History - stack, 0 ────────────────────────╮
+│   The Mirror               Arash Moreau          3:33      3││ Empty                                       │
+│   Open Valley              Arash Moreau          3:54      7││                                             │
+│   No Canyon                Arash Moreau          2:19      0││                                             │
+│   No Bridge                Arash Moreau          4:10      2││                                             │
+╰─────────────────────────────────────────────────────────────╯╰─────────────────────────────────────────────╯
+
+ enter play  a queue  n next  f fav  g journey  r radio  s shuffle  u undo  / search  ? help  q quit
+### playing and queued
+ ♪ NAVA     1 Library   2 Browse   3 Playlist   4 Top 25   5 X-ray                                  speed x1
+╭─ Library - 2000 tracks ─────────────────────────────────────╮╭─ Now playing ───────────────────────────────╮
+│   Title                    Artist^               Time  Plays││ No Thunder                                  │
+│▸  No Thunder               Anya Petrov           2:46      3┃│ Anya Petrov - Ivory Glacier                 │
+│   Anchor & Harvest         Anya Petrov           4:31      4││ Pop  105 bpm  energy ███████░░░             │
+│  •Meadow of Lantern        Anya Petrov           3:18     78││ 0:02  ●──────────────────────────────  2:46 │
+│   No Pattern               Anya Petrov           4:58      5││ buffer ░████████████████████ 63/64          │
+│   Rhythm of Horizon        Anya Petrov           3:33      0││ ring: head 1 tail 0  underruns 0            │
+│   Rhythm of Forest         Anya Petrov           3:48     18││ ● playing   speed x1                        │
+│   Satellite & Horizon      Anya Petrov           3:37      4│╰─────────────────────────────────────────────╯
+│   Northern River           Anya Petrov           3:59      0│╭─ Up next - deque, 1 tracks, 0:03:18 ────────╮
+│   Window of Horizon        Anya Petrov           2:45      0││  1 Meadow of Lantern - Anya Petrov     3:18 │
+│   Meadow of Ink            Anya Petrov           2:00      1││                                             │
+│   Upper Compass            Anya Petrov           3:50    572││                                             │
+│   Shadow of Ocean          Anya Petrov           4:47      0││                                             │
+│   Number of Quarry         Anya Petrov           3:26    514││                                             │
+│   The Cathedral            Anya Petrov           3:10     37││                                             │
+│   The Thunder              Anya Petrov           2:36    200││                                             │
+│   Lost Bridge              Anya Petrov           2:19     47││                                             │
+│   The Harbor               Anya Petrov           2:29    116││                                             │
+│   Lazy Rhythm              Anya Petrov           3:31     26││                                             │
+│   No Meadow                Anya Petrov           4:17     84││                                             │
+│   Mirror of Engine         Anya Petrov           3:21    170││                                             │
+│   Kingdom & Harbor         Anya Petrov           4:46     23││                                             │
+│   Gilded Glacier           Anya Petrov           4:32      1││                                             │
+│   No Journey               Anya Petrov           3:55     12│╰─────────────────────────────────────────────╯
+│   No Harbor                Anya Petrov           3:01      5│╭─ History - stack, 0 ────────────────────────╮
+│   The Mirror               Arash Moreau          3:33      3││ Empty                                       │
+│   Open Valley              Arash Moreau          3:54      7││                                             │
+│   No Canyon                Arash Moreau          2:19      0││                                             │
+│   No Bridge                Arash Moreau          4:10      2││                                             │
+╰─────────────────────────────────────────────────────────────╯╰─────────────────────────────────────────────╯
+ Plays next: "Meadow of Lantern"
+ enter play  a queue  n next  f fav  g journey  r radio  s shuffle  u undo  / search  ? help  q quit
+### browse tree
+ ♪ NAVA     1 Library   2 Browse   3 Playlist   4 Top 25   5 X-ray                                  speed x1
+╭─ Browse - artist > album > track  (tree, DFS) ──────────────╮╭─ Now playing ───────────────────────────────╮
+│▾ Anya Petrov                                      24 tracks ┃│ No Thunder                                  │
+│  ▾ Ivory Glacier                                   6 tracks ┃│ Anya Petrov - Ivory Glacier                 │
+│  ▸ 01  No Thunder                                      2:46 ┃│ Pop  105 bpm  energy ███████░░░             │
+│    02  Anchor & Harvest                                4:31 ┃│ 0:02  ●──────────────────────────────  2:46 │
+│    03  Meadow of Lantern                               3:18 ┃│ buffer ░████████████████████ 63/64          │
+│    04  No Pattern                                      4:58 ┃│ ring: head 1 tail 0  underruns 0            │
+│    05  Rhythm of Horizon                               3:33 ┃│ ● playing   speed x1                        │
+│    06  Rhythm of Forest                                3:48 ┃╰─────────────────────────────────────────────╯
+│  ▸ The Rhythm Sessions                            10 tracks │╭─ Up next - deque, 1 tracks, 0:03:18 ────────╮
+│  ▸ Wandering Number                                8 tracks ││  1 Meadow of Lantern - Anya Petrov     3:18 │
+│▸ Arash Moreau                                     20 tracks ││                                             │
+│▸ Bruno Hartmann                                   17 tracks ││                                             │
+│▸ Bruno Vance                                      24 tracks ││                                             │
+│▸ Clara Alvarez                                    26 tracks ││                                             │
+│▸ Clara Tanaka                                     22 tracks ││                                             │
+│▸ Dmitri Costa                                     19 tracks ││                                             │
+│▸ Dmitri Ehlers                                    23 tracks ││                                             │
+│▸ Elif Okafor                                      15 tracks ││                                             │
+│▸ Esme Kowalski                                    15 tracks ││                                             │
+│▸ Farid Ehlers                                     26 tracks ││                                             │
+│▸ Farid Nilsson                                    16 tracks ││                                             │
+│▸ Farid Vance                                      15 tracks ││                                             │
+│▸ Greta Kowalski                                   24 tracks ││                                             │
+│▸ Hugo Bellini                                     32 tracks │╰─────────────────────────────────────────────╯
+│▸ Kian Kowalski                                    21 tracks │╭─ History - stack, 0 ────────────────────────╮
+│▸ Kian Nilsson                                     33 tracks ││ Empty                                       │
+│▸ Leon Pohl                                        24 tracks ││                                             │
+│▸ Maya Nilsson                                     13 tracks ││                                             │
+│▸ Maya Tanaka                                      38 tracks ││                                             │
+╰─────────────────────────────────────────────────────────────╯╰─────────────────────────────────────────────╯
+ Plays next: "Meadow of Lantern"
+ enter play  a queue  n next  f fav  g journey  r radio  s shuffle  u undo  / search  ? help  q quit
+### search
+ ♪ NAVA     1 Library   2 Browse   3 Playlist   4 Top 25   5 X-ray                                  speed x1
+╭─ Library - 33 of 2000 match "heavy glac" ───────────────────╮╭─ Now playing ───────────────────────────────╮
+│   Title                    Artist^               Time  Plays││ No Thunder                                  │
+│   Glacier & Balcony        The Heavy Anchors     5:22      2┃│ Anya Petrov - Ivory Glacier                 │
+│   Feather of Window        The Heavy Glaciers    2:06      3┃│ Pop  105 bpm  energy ███████░░░             │
+│   Valley & Ink             The Heavy Glaciers    4:53      0┃│ 0:02  ●──────────────────────────────  2:46 │
+│   Kind Island              The Heavy Glaciers    2:34     42┃│ buffer ░████████████████████ 63/64          │
+│   The Ember                The Heavy Glaciers    5:10    250┃│ ring: head 1 tail 0  underruns 0            │
+│   Golden Dragon            The Heavy Glaciers    2:33     79┃│ ● playing   speed x1                        │
+│   Hidden Ink               The Heavy Glaciers    2:07     51┃╰─────────────────────────────────────────────╯
+│   The Harbor               The Heavy Glaciers    3:08    193┃╭─ Up next - deque, 1 tracks, 0:03:18 ────────╮
+│   No Dragon                The Heavy Glaciers    4:40    132┃│  1 Meadow of Lantern - Anya Petrov     3:18 │
+│   Horizon of Kingdom       The Heavy Glaciers    4:26      3┃│                                             │
+│   No Island                The Heavy Glaciers    4:27     12┃│                                             │
+│   Engine & Compass         The Heavy Glaciers    4:21    202┃│                                             │
+│   Orchard & Elevator       The Heavy Glaciers    3:57      5┃│                                             │
+│   Ink & Cathedral          The Heavy Glaciers    4:55      3┃│                                             │
+│   Shadow of Kingdom        The Heavy Glaciers    4:27      1┃│                                             │
+│   Lantern & Cathedral      The Heavy Glaciers    5:05      1┃│                                             │
+│   Wandering Letter         The Heavy Glaciers    2:03      7┃│                                             │
+│   No Glacier               The Heavy Glaciers    2:09      3┃│                                             │
+│   Jagged Feather           The Heavy Glaciers    4:49      2┃│                                             │
+│   The Forest               The Heavy Glaciers    4:14     18┃│                                             │
+│   No Desert                The Heavy Glaciers    4:15      1┃│                                             │
+│   Journey of Thunder       The Heavy Glaciers    2:31     48┃│                                             │
+│   No Echo                  The Heavy Glaciers    3:27      3┃╰─────────────────────────────────────────────╯
+│   The Canyon               The Heavy Glaciers    3:52     66│╭─ History - stack, 0 ────────────────────────╮
+│   Lunar Valley             The Heavy Glaciers    4:15    411││ Empty                                       │
+│   Crimson Kingdom          The Heavy Glaciers    2:33      2││                                             │
+│   Gravity & Forest         The Heavy Glaciers    3:28     25││                                             │
+│   No Canyon                The Heavy Glaciers    2:20      2││                                             │
+╰─────────────────────────────────────────────────────────────╯╰─────────────────────────────────────────────╯
+ Plays next: "Meadow of Lantern"
+ enter play  a queue  n next  f fav  g journey  r radio  s shuffle  u undo  / search  ? help  q quit
+### duration range
+ ♪ NAVA     1 Library   2 Browse   3 Playlist   4 Top 25   5 X-ray                                  speed x1
+╭─ Library - 309 of 2000 match "2:30-3:00" ───────────────────╮╭─ Now playing ───────────────────────────────╮
+│   Title                    Artist^               Time  Plays││ No Thunder                                  │
+│▸  No Thunder               Anya Petrov           2:46      3┃│ Anya Petrov - Ivory Glacier                 │
+│   Window of Horizon        Anya Petrov           2:45      0┃│ Pop  105 bpm  energy ███████░░░             │
+│   The Thunder              Anya Petrov           2:36    200││ 0:02  ●──────────────────────────────  2:46 │
+│   No Letter                Arash Moreau          2:47      3││ buffer ░████████████████████ 63/64          │
+│   Dragon of Meadow         Arash Moreau          2:42     26││ ring: head 1 tail 0  underruns 0            │
+│   Window & Pattern         Bruno Hartmann        2:52     55││ ● playing   speed x1                        │
+│   Elevator & River         Bruno Hartmann        2:41     56│╰─────────────────────────────────────────────╯
+│   Iron Echo                Bruno Vance           2:57    290│╭─ Up next - deque, 1 tracks, 0:03:18 ────────╮
+│   The Ink                  Bruno Vance           2:56      1││  1 Meadow of Lantern - Anya Petrov     3:18 │
+│   The Harbor               Bruno Vance           2:57     11││                                             │
+│   The Ember                Clara Alvarez         2:49      3││                                             │
+│   Bridge & Compass         Clara Alvarez         2:40     46││                                             │
+│   No Harbor                Clara Alvarez         2:55     85││                                             │
+│   The Island               Clara Alvarez         2:41      2││                                             │
+│   Bitter Elevator          Clara Alvarez         2:49      3││                                             │
+│   Satellite of Pattern     Clara Alvarez         2:34      2││                                             │
+│   Satellite of Balcony     Clara Alvarez         2:42    119││                                             │
+│   Harvest of Desert        Clara Alvarez         2:55      9││                                             │
+│   Ivory Satellite          Clara Alvarez         2:39      3││                                             │
+│   The Satellite            Clara Alvarez         2:30    484││                                             │
+│   The Dragon               Clara Tanaka          2:50      3││                                             │
+│   Quiet Elevator           Clara Tanaka          2:59      2││                                             │
+│   Distant Kingdom          Clara Tanaka          2:46     30│╰─────────────────────────────────────────────╯
+│   Ink of Balcony           Clara Tanaka          3:00    125│╭─ History - stack, 0 ────────────────────────╮
+│   The Horizon              Clara Tanaka          2:39      3││ Empty                                       │
+│   No River                 Clara Tanaka          2:59      2││                                             │
+│   Garden of Highway        Clara Tanaka          2:59      3││                                             │
+│   Valley & Desert          Dmitri Costa          2:32      4││                                             │
+╰─────────────────────────────────────────────────────────────╯╰─────────────────────────────────────────────╯
+ Plays next: "Meadow of Lantern"
+ enter play  a queue  n next  f fav  g journey  r radio  s shuffle  u undo  / search  ? help  q quit
+### bad network
+ ♪ NAVA     1 Library   2 Browse   3 Playlist   4 Top 25   5 X-ray                                  speed x1
+╭─ Library - 2000 tracks ─────────────────────────────────────╮╭─ Now playing ───────────────────────────────╮
+│   Title                    Artist                Time  Plays││ No Thunder                                  │
+│   Feather of Window        The Heavy Glaciers    2:06      3┃│ Anya Petrov - Ivory Glacier                 │
+│   Valley & Ink             The Heavy Glaciers    4:53      0││ Pop  105 bpm  energy ███████░░░             │
+│   Kind Island              The Heavy Glaciers    2:34     42││ 0:09  ━●─────────────────────────────  2:46 │
+│   The Ember                The Heavy Glaciers    5:10    250││ buffer ░░░░░░░░░░░░░░░░░░░░░ 0/64           │
+│   Golden Dragon            The Heavy Glaciers    2:33     79││ ring: head 51 tail 51  underruns 5 BAD NET  │
+│   Hidden Ink               The Heavy Glaciers    2:07     51││ ● playing   speed x1                        │
+│   Whisper & Thunder        The Heavy Weathers    2:24     56│╰─────────────────────────────────────────────╯
+│   Harvest & Shadow         The Heavy Weathers    2:16     16│╭─ Up next - deque, 1 tracks, 0:03:18 ────────╮
+│   The Whisper              The Heavy Weathers    2:49      2││  1 Meadow of Lantern - Anya Petrov     3:18 │
+│   No Engine                The Heavy Weathers    4:12     42││                                             │
+│   No Gravity               The Heavy Weathers    2:28      4││                                             │
+│   Violet Circuit           The Heavy Weathers    5:08    317││                                             │
+│   No Compass               The Heavy Weathers    4:35      7││                                             │
+│   Meadow of Meadow         The Heavy Weathers    3:09      4││                                             │
+│   No Forest                The Heavy Weathers    3:28      3││                                             │
+│   Distant Feather          The Heavy Weathers    5:06    131││                                             │
+│   No Pattern               Nika Santos           2:57      0││                                             │
+│   Thunder & Satellite      Nika Santos           4:00    213││                                             │
+│   Dragon & Jungle          Nika Santos           2:10      2││                                             │
+│   Crimson Ember            Nika Santos           3:23      3││                                             │
+│   The Gravity              Nika Santos           4:02      3││                                             │
+│   No Ocean                 Nika Santos           4:18    180││                                             │
+│   Lantern & Compass        Theo Grau             4:16    111│╰─────────────────────────────────────────────╯
+│   No River                 Theo Grau             4:23    514│╭─ History - stack, 0 ────────────────────────╮
+│   No Island                Theo Grau             5:14      1││ Empty                                       │
+│   Number & Signal          Theo Grau             2:49      1││                                             │
+│   Orchard & Journey        Theo Grau             3:06      8││                                             │
+│   Faded Mirror             Theo Grau             2:07     87││                                             │
+╰─────────────────────────────────────────────────────────────╯╰─────────────────────────────────────────────╯
+ Bad network ON - watch the buffer drain
+ enter play  a queue  n next  f fav  g journey  r radio  s shuffle  u undo  / search  ? help  q quit
+### x-ray
+ ♪ NAVA     1 Library   2 Browse   3 Playlist   4 Top 25   5 X-ray                                  speed x1
+╭─ X-ray ─────────────────────────────────────────────────────╮╭─ Now playing ───────────────────────────────╮
+│Live view of the data structures behind the player           ┃│ No Thunder                                  │
+│                                                             ┃│ Anya Petrov - Ivory Glacier                 │
+│Vec  - dynamic array (doubling)                              ┃│ Pop  105 bpm  energy ███████░░░             │
+│  catalogue: 2000 tracks in 2048 slots, 568 bytes each       ┃│ 0:09  ━●─────────────────────────────  2:46 │
+│  order 2000 ids, view 2000 ids (search result), rows 2000   ┃│ buffer ░░░░░░░░░░░░░░░░░░░░░ 0/64           │
+│Hash table - separate chaining, id -> slot                   ┃│ ring: head 51 tail 51  underruns 5 BAD NET  │
+│  2048 buckets, 2000 entries, load 0.98, longest chain 5     ┃│ ● playing   speed x1                        │
+│  chains of length 0:767  1:740  2:393  3:123  4:20  5+:5    ┃╰─────────────────────────────────────────────╯
+│  also: 'queued' set (1 ids), active playlist set (0 ids)    ┃╭─ Up next - deque, 1 tracks, 0:03:18 ────────╮
+│Deque - circular array: Up next                              ┃│  1 Meadow of Lantern - Anya Petrov     3:18 │
+│  1 items, capacity 8, head at slot 7 (it wraps around!)     ┃│                                             │
+│Stack x2 - History and Undo                                  ┃│                                             │
+│  history depth 0, undo depth 1                              ┃│                                             │
+│Doubly linked list - playlist "Favorites" (1 playlists)      ┃│                                             │
+│  0 nodes; moving one re-points 4 pointers, nothing is copied┃│                                             │
+│Ring buffer - audio chunks (decoder -> sound card)           ┃│                                             │
+│  capacity 64, filled 0, head 51, tail 51, underruns 5       ┃│                                             │
+│Trie - search by word prefix                                 ┃│                                             │
+│  672 nodes; typing 'mid' walks 3 edges no matter how many...┃│                                             │
+│AVL tree - tracks keyed by duration (search '2:30-4:00')     ┃│                                             │
+│  2000 keys, height 13 (perfectly packed would be 11; a pl...┃│                                             │
+│Binary heap - Top 25 by plays                                ┃│                                             │
+│  scanned 2000 tracks, only 130 heap pushes needed           ┃│                                             │
+│Graph - similar songs (6 nearest + 2 cross-artist links each)┃╰─────────────────────────────────────────────╯
+│  2000 songs, 16002 links, 1 connected component             ┃╭─ History - stack, 0 ────────────────────────╮
+│  g = Dijkstra (smoothest path),  r = BFS (nearest neighbo...┃│ Empty                                       │
+│n-ary tree - Browse                                          ┃│                                             │
+│  85 artists, 253 albums, 2000 tracks; collapsed subtrees ...┃│                                             │
+│Merge sort (stable) and Fisher-Yates shuffle                 ││                                             │
+╰─────────────────────────────────────────────────────────────╯╰─────────────────────────────────────────────╯
+ Bad network ON - watch the buffer drain
+ enter play  a queue  n next  f fav  g journey  r radio  s shuffle  u undo  / search  ? help  q quit
+### favourite, journey, queue focus
+ ♪ NAVA     1 Library   2 Browse   3 Playlist   4 Top 25   5 X-ray                                  speed x1
+╭─ Library - 2000 tracks ─────────────────────────────────────╮╭─ Now playing ───────────────────────────────╮
+│   Title                    Artist                Time  Plays││ No Thunder                                  │
+│ ♥•Feather of Window        The Heavy Glaciers    2:06      3┃│ Anya Petrov - Ivory Glacier                 │
+│   Valley & Ink             The Heavy Glaciers    4:53      0││ Pop  105 bpm  energy ███████░░░             │
+│  •Kind Island              The Heavy Glaciers    2:34     42││ 0:09  ━●─────────────────────────────  2:46 │
+│   The Ember                The Heavy Glaciers    5:10    250││ buffer ░░░░░░░░░░░░░░░░░░░░░ 0/64           │
+│   Golden Dragon            The Heavy Glaciers    2:33     79││ ring: head 51 tail 51  underruns 5 BAD NET  │
+│   Hidden Ink               The Heavy Glaciers    2:07     51││ ● playing   speed x1                        │
+│   Whisper & Thunder        The Heavy Weathers    2:24     56│╰─────────────────────────────────────────────╯
+│   Harvest & Shadow         The Heavy Weathers    2:16     16│╭─ Up next - deque, 27 tracks, 1:40:25 ───────╮
+│   The Whisper              The Heavy Weathers    2:49      2││  1 Meadow of Lantern - Anya Petrov     3:18 │
+│   No Engine                The Heavy Weathers    4:12     42││  2 No Dragon - Kian Kowalski           3:31 │
+│   No Gravity               The Heavy Weathers    2:28      4││  3 No Lantern - The Golden Kites       3:16 │
+│   Violet Circuit           The Heavy Weathers    5:08    317││  4 Thunder & Letter - Dmitri Costa     5:24 │
+│   No Compass               The Heavy Weathers    4:35      7││  5 Hollow Feather - The Violet Win...  4:42 │
+│   Meadow of Meadow         The Heavy Weathers    3:09      4││  6 Frozen Signal - The Golden Kites    5:22 │
+│   No Forest                The Heavy Weathers    3:28      3││  7 Window & Thunder - The Golden K...  4:15 │
+│   Distant Feather          The Heavy Weathers    5:06    131││  8 The Forest - The Golden Kites       4:03 │
+│   No Pattern               Nika Santos           2:57      0││  9 Canyon & Quarry - The Mellow Inks   4:37 │
+│   Thunder & Satellite      Nika Santos           4:00    213││ 10 Umbrella of Valley - The Wild M...  3:18 │
+│   Dragon & Jungle          Nika Santos           2:10      2││ 11 Electric Garden - Nika Moreau       2:51 │
+│   Crimson Ember            Nika Santos           3:23      3││ 12 Midnight Rhythm - The Wild Meadows  4:04 │
+│   The Gravity              Nika Santos           4:02      3││ 13 Canyon of Echo - Nika Moreau        2:50 │
+│   No Ocean                 Nika Santos           4:18    180││ 14 Pattern & Number - The Quiet Va...  2:05 │
+│   Lantern & Compass        Theo Grau             4:16    111│╰─────────────────────────────────────────────╯
+│   No River                 Theo Grau             4:23    514│╭─ History - stack, 0 ────────────────────────╮
+│   No Island                Theo Grau             5:14      1││ Empty                                       │
+│   Number & Signal          Theo Grau             2:49      1││                                             │
+│   Orchard & Journey        Theo Grau             3:06      8││                                             │
+│   Faded Mirror             Theo Grau             2:07     87││                                             │
+╰─────────────────────────────────────────────────────────────╯╰─────────────────────────────────────────────╯
+ Journey: 26 tracks, smoothest path to "Feather of Window" (cost 3.54)
+ up/down move   J/K reorder   x remove   enter play   tab back
+### quit confirmation
+ ♪ NAVA     1 Library   2 Browse   3 Playlist   4 Top 25   5 X-ray                                  speed x1
+╭─ Library - 2000 tracks ─────────────────────────────────────╮╭─ Now playing ───────────────────────────────╮
+│   Title                    Artist                Time  Plays││ No Thunder                                  │
+│ ♥•Feather of Window        The Heavy Glaciers    2:06      3┃│ Anya Petrov - Ivory Glacier                 │
+│   Valley & Ink             The Heavy Glaciers    4:53      0││ Pop  105 bpm  energy ███████░░░             │
+│  •Kind Island              The Heavy Glaciers    2:34     42││ 0:09  ━●─────────────────────────────  2:46 │
+│   The Ember                The Heavy Glaciers    5:10    250││ buffer ░░░░░░░░░░░░░░░░░░░░░ 0/64           │
+│   Golden Dragon            The Heavy Glaciers    2:33     79││ ring: head 51 tail 51  underruns 5 BAD NET  │
+│   Hidden Ink               The Heavy Glaciers    2:07     51││ ● playing   speed x1                        │
+│   Whisper & Thunder        The Heavy Weathers    2:24     56│╰─────────────────────────────────────────────╯
+│   Harvest & Shadow         The Heavy Weathers    2:16     16│╭─ Up next - deque, 27 tracks, 1:40:25 ───────╮
+│   The Whisper              The Heavy Weathers    2:49      2││  1 Meadow of Lantern - Anya Petrov     3:18 │
+│   No Engine                The Heavy Weathers    4:12     42││  2 No Dragon - Kian Kowalski           3:31 │
+│   No Gravity               The Heavy Weathers    2:28      4││  3 No Lantern - The Golden Kites       3:16 │
+│   Violet Circuit           The Heavy Weathers    5:08    317││  4 Thunder & Letter - Dmitri Costa     5:24 │
+│   No Compass               The Heavy Weathers    4:35      7││  5 Hollow Feather - The Violet Win...  4:42 │
+│   Meadow of Meadow         The Heavy Weathers    3:09      4││  6 Frozen Signal - The Golden Kites    5:22 │
+│   No Forest                The Heavy Weathers    3:28      3││  7 Window & Thunder - The Golden K...  4:15 │
+│   Distant Feather          The Heavy Weathers    5:06    131││  8 The Forest - The Golden Kites       4:03 │
+│   No Pattern               Nika Santos           2:57      0││  9 Canyon & Quarry - The Mellow Inks   4:37 │
+│   Thunder & Satellite      Nika Santos           4:00    213││ 10 Umbrella of Valley - The Wild M...  3:18 │
+│   Dragon & Jungle          Nika Santos           2:10      2││ 11 Electric Garden - Nika Moreau       2:51 │
+│   Crimson Ember            Nika Santos           3:23      3││ 12 Midnight Rhythm - The Wild Meadows  4:04 │
+│   The Gravity              Nika Santos           4:02      3││ 13 Canyon of Echo - Nika Moreau        2:50 │
+│   No Ocean                 Nika Santos           4:18    180││ 14 Pattern & Number - The Quiet Va...  2:05 │
+│   Lantern & Compass        Theo Grau             4:16    111│╰─────────────────────────────────────────────╯
+│   No River                 Theo Grau             4:23    514│╭─ History - stack, 0 ────────────────────────╮
+│   No Island                Theo Grau             5:14      1││ Empty                                       │
+│   Number & Signal          Theo Grau             2:49      1││                                             │
+│   Orchard & Journey        Theo Grau             3:06      8││                                             │
+│   Faded Mirror             Theo Grau             2:07     87││                                             │
+╰─────────────────────────────────────────────────────────────╯╰─────────────────────────────────────────────╯
+ Quit Nava?   y / Enter = quit    any other key = stay
+ up/down move   J/K reorder   x remove   enter play   tab back
+### stayed
+ ♪ NAVA     1 Library   2 Browse   3 Playlist   4 Top 25   5 X-ray                                  speed x1
+╭─ Library - 2000 tracks ─────────────────────────────────────╮╭─ Now playing ───────────────────────────────╮
+│   Title                    Artist                Time  Plays││ No Thunder                                  │
+│ ♥•Feather of Window        The Heavy Glaciers    2:06      3┃│ Anya Petrov - Ivory Glacier                 │
+│   Valley & Ink             The Heavy Glaciers    4:53      0││ Pop  105 bpm  energy ███████░░░             │
+│  •Kind Island              The Heavy Glaciers    2:34     42││ 0:09  ━●─────────────────────────────  2:46 │
+│   The Ember                The Heavy Glaciers    5:10    250││ buffer ░░░░░░░░░░░░░░░░░░░░░ 0/64           │
+│   Golden Dragon            The Heavy Glaciers    2:33     79││ ring: head 51 tail 51  underruns 5 BAD NET  │
+│   Hidden Ink               The Heavy Glaciers    2:07     51││ ● playing   speed x1                        │
+│   Whisper & Thunder        The Heavy Weathers    2:24     56│╰─────────────────────────────────────────────╯
+│   Harvest & Shadow         The Heavy Weathers    2:16     16│╭─ Up next - deque, 27 tracks, 1:40:25 ───────╮
+│   The Whisper              The Heavy Weathers    2:49      2││  1 Meadow of Lantern - Anya Petrov     3:18 │
+│   No Engine                The Heavy Weathers    4:12     42││  2 No Dragon - Kian Kowalski           3:31 │
+│   No Gravity               The Heavy Weathers    2:28      4││  3 No Lantern - The Golden Kites       3:16 │
+│   Violet Circuit           The Heavy Weathers    5:08    317││  4 Thunder & Letter - Dmitri Costa     5:24 │
+│   No Compass               The Heavy Weathers    4:35      7││  5 Hollow Feather - The Violet Win...  4:42 │
+│   Meadow of Meadow         The Heavy Weathers    3:09      4││  6 Frozen Signal - The Golden Kites    5:22 │
+│   No Forest                The Heavy Weathers    3:28      3││  7 Window & Thunder - The Golden K...  4:15 │
+│   Distant Feather          The Heavy Weathers    5:06    131││  8 The Forest - The Golden Kites       4:03 │
+│   No Pattern               Nika Santos           2:57      0││  9 Canyon & Quarry - The Mellow Inks   4:37 │
+│   Thunder & Satellite      Nika Santos           4:00    213││ 10 Umbrella of Valley - The Wild M...  3:18 │
+│   Dragon & Jungle          Nika Santos           2:10      2││ 11 Electric Garden - Nika Moreau       2:51 │
+│   Crimson Ember            Nika Santos           3:23      3││ 12 Midnight Rhythm - The Wild Meadows  4:04 │
+│   The Gravity              Nika Santos           4:02      3││ 13 Canyon of Echo - Nika Moreau        2:50 │
+│   No Ocean                 Nika Santos           4:18    180││ 14 Pattern & Number - The Quiet Va...  2:05 │
+│   Lantern & Compass        Theo Grau             4:16    111│╰─────────────────────────────────────────────╯
+│   No River                 Theo Grau             4:23    514│╭─ History - stack, 0 ────────────────────────╮
+│   No Island                Theo Grau             5:14      1││ Empty                                       │
+│   Number & Signal          Theo Grau             2:49      1││                                             │
+│   Orchard & Journey        Theo Grau             3:06      8││                                             │
+│   Faded Mirror             Theo Grau             2:07     87││                                             │
+╰─────────────────────────────────────────────────────────────╯╰─────────────────────────────────────────────╯
+ Journey: 26 tracks, smoothest path to "Feather of Window" (cost 3.54)
+ up/down move   J/K reorder   x remove   enter play   tab back
